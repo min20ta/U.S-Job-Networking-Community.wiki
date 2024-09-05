@@ -1,4 +1,4 @@
-## MVVM 패턴 (Model, View, ViewModel) 적용 
+## MVVM 패턴 (Model, View, ViewModel)
 ![image](https://github.com/user-attachments/assets/1eb96150-76cd-4887-ba26-a085250bafaa)
 <br/>
 <br/>
